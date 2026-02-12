@@ -1,0 +1,38 @@
+<!-- 需求详情页面 -->
+<view class="container">
+  <view class="card">
+    <view class="info-item">
+      <text class="label">发布人：</text>
+      <text>{{request.userName}}</text>
+    </view>
+
+    <view class="info-item">
+      <text class="label">时间：</text>
+      <text>{{request.time}}</text>
+    </view>
+
+    <view class="info-item">
+      <text class="label">地点：</text>
+      <text>{{request.location}}</text>
+    </view>
+
+    <view class="info-item" wx:if="{{request.note}}">
+      <text class="label">备注：</text>
+      <text>{{request.note}}</text>
+    </view>
+
+    <view class="info-item">
+      <text class="label">状态：</text>
+      <text class="status">{{request.status === 'open' ? '等待接单' : '已接单'}}</text>
+    </view>
+
+    <view class="info-item" wx:if="{{request.volunteerName}}">
+      <text class="label">志愿者：</text>
+      <text>{{request.volunteerName}}</text>
+    </view>
+  </view>
+
+  <button wx:if="{{request.status === 'accepted'}}" class="big-button" bindtap="goChat">
+    进入聊天
+  </button>
+</view>

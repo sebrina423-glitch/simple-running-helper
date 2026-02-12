@@ -1,0 +1,13 @@
+<!-- 聊天页面 -->
+<view class="container">
+  <scroll-view class="messages" scroll-y scroll-into-view="{{scrollId}}">
+    <view wx:for="{{messages}}" wx:key="index" id="msg{{index}}" class="message {{item.isMine ? 'mine' : 'other'}}">
+      <view class="bubble">{{item.text}}</view>
+    </view>
+  </scroll-view>
+
+  <view class="input-bar">
+    <input class="input" value="{{inputText}}" bindinput="onInput" placeholder="输入消息" />
+    <button bindtap="send">发送</button>
+  </view>
+</view>

@@ -1,0 +1,19 @@
+<!-- 登录页面 -->
+<view class="container">
+  <view class="title">盲人助跑</view>
+
+  <view class="form">
+    <input class="input" placeholder="输入你的昵称" value="{{name}}" bindinput="onNameInput" />
+
+    <view class="role-select">
+      <view class="role {{role === 'blind' ? 'active' : ''}}" bindtap="selectRole" data-role="blind">
+        我是盲人
+      </view>
+      <view class="role {{role === 'volunteer' ? 'active' : ''}}" bindtap="selectRole" data-role="volunteer">
+        我是志愿者
+      </view>
+    </view>
+
+    <button class="big-button" bindtap="login">进入</button>
+  </view>
+</view>

@@ -1,0 +1,32 @@
+<!-- 首页 -->
+<view class="container">
+  <!-- 盲人视图 -->
+  <view wx:if="{{userRole === 'blind'}}">
+    <view class="welcome">你好，{{userName}}</view>
+    <button class="big-button" bindtap="goCreate">呼叫志愿者</button>
+
+    <view class="my-requests">
+      <view class="section-title">我的需求</view>
+      <view wx:for="{{myRequests}}" wx:key="id" class="card" bindtap="goDetail" data-id="{{item.id}}">
+        <view>时间：{{item.time}}</view>
+        <view>地点：{{item.location}}</view>
+        <view class="status">状态：{{item.status === 'open' ? '等待接单' : '已接单'}}</view>
+      </view>
+      <view wx:if="{{myRequests.length === 0}}" class="empty">暂无需求</view>
+    </view>
+  </view>
+
+  <!-- 志愿者视图 -->
+  <view wx:if="{{userRole === 'volunteer'}}">
+    <view class="welcome">你好，{{userName}}</view>
+
+    <view class="section-title">待接单需求</view>
+    <view wx:for="{{openRequests}}" wx:key="id" class="card">
+      <view>盲人：{{item.userName}}</view>
+      <view>时间：{{item.time}}</view>
+      <view>地点：{{item.location}}</view>
+      <button bindtap="acceptRequest" data-id="{{item.id}}">接单</button>
+    </view>
+    <view wx:if="{{openRequests.length === 0}}" class="empty">暂无待接单需求</view>
+  </view>
+</view>

@@ -1,0 +1,21 @@
+<!-- 发布需求页面 -->
+<view class="container">
+  <view class="form">
+    <view class="form-item">
+      <view class="label">活动时间</view>
+      <input class="input" placeholder="例如：明天下午3点" value="{{time}}" bindinput="onTimeInput" />
+    </view>
+
+    <view class="form-item">
+      <view class="label">活动地点</view>
+      <input class="input" placeholder="例如：人民公园" value="{{location}}" bindinput="onLocationInput" />
+    </view>
+
+    <view class="form-item">
+      <view class="label">备注</view>
+      <textarea class="input" placeholder="其他说明（可选）" value="{{note}}" bindinput="onNoteInput" />
+    </view>
+
+    <button class="big-button" bindtap="submit">发布需求</button>
+  </view>
+</view>

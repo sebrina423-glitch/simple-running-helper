@@ -1,0 +1,23 @@
+/* 发布需求页面样式 */
+.container {
+  padding: 20px;
+}
+
+.form-item {
+  margin-bottom: 20px;
+}
+
+.label {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+textarea.input {
+  min-height: 80px;
+}

@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/home/home",
+    "pages/create/create",
+    "pages/detail/detail",
+    "pages/chat/chat"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#4A90E2",
+    "navigationBarTitleText": "盲人助跑",
+    "navigationBarTextStyle": "white"
+  },
+  "style": "v2"
+}
